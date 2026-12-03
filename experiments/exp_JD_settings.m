@@ -8,12 +8,6 @@ setup_sJDpaper;
 
 data_path = string(fullfile(project_dir, "results", "data")) + filesep;
 figure_dir = fullfile(project_dir, "results", "figures");
-if ~isfolder(data_path)
-    mkdir(data_path);
-end
-if ~isfolder(figure_dir)
-    mkdir(figure_dir);
-end
 figure_prefix = string(fullfile(figure_dir, "JD"));
 
 MatrixIds = [

@@ -3,9 +3,21 @@ function setup_sJDpaper()
 
 project_dir = fileparts(mfilename("fullpath"));
 addpath(project_dir);
+
+% Add experiments to MATLAB path.
+addpath(fullfile(project_dir, "experiments"));
+
+% Install dependecies, if necessary.
 addpath(fullfile(project_dir, "deps"));
 setup_ssget(project_dir);
-addpath(fullfile(project_dir, "experiments"));
 setup_randomized_eigensolver_toolbox(project_dir);
+
+% Create results directory, if necessary.
+result_dirs = fullfile(project_dir, "results", ["data", "figures"]);
+for result_dir = result_dirs
+    if ~isfolder(result_dir)
+        mkdir(result_dir);
+    end
+end
 
 end

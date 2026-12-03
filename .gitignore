@@ -4,7 +4,6 @@
 *.err
 *.mat
 
-/lib/*
-!/lib/download_lib.m
 /deps/ssget/
 /deps/rest/
+/results/
