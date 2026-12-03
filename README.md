@@ -8,12 +8,9 @@ This repository contains the experimental code for *A Sketched Block Jacobi–Da
 
 ### 1. Download matrices and toolbox
 
-Run `setup_sJDpaper`. It installs SSGET when necessary. Each matrix is downloaded
-automatically by SSGET the first time an experiment uses it.
-
-Also run `lib/download_lib.m`. Ensure that:
-
-- `lib/` contains `RandomizedEigensolverToolbox/`.
+Run `setup_sJDpaper`. It installs SSGET and the randomized eigensolver toolbox
+when necessary. Each matrix is downloaded automatically by SSGET the first time
+an experiment uses it.
 
 ### 2. Generate experimental data
 

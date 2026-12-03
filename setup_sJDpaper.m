@@ -6,10 +6,6 @@ addpath(project_dir);
 addpath(fullfile(project_dir, "deps"));
 setup_ssget(project_dir);
 addpath(fullfile(project_dir, "experiments"));
-
-% Use the bundled implementations ahead of any older solver paths.
-toolbox_src = fullfile(project_dir, "lib", "RandomizedEigensolverToolbox", "src");
-assert(isfolder(toolbox_src), "The bundled RandomizedEigensolverToolbox is missing.");
-addpath(genpath(toolbox_src), "-begin");
+setup_randomized_eigensolver_toolbox(project_dir);
 
 end
