@@ -16,17 +16,19 @@ if ~isfolder(figure_dir)
 end
 figure_prefix = string(fullfile(figure_dir, "JD"));
 
-MatNames = ["Si5H12";       % 19,896
-    "SiO";                 % 33,401
-    "mario001";            % 38,434
-    "c-65";                % 48,066
-    "Andrews";             % 60,000
-    "Ga3As3H12";           % 61,349
-    "finan512";            % 74,752
-    "Si34H36";             % 97,569
-    "Ga10As10H30";         % 113,081
-    "SiO2"];               % 155,331
-FileNames = fullfile(string(project_dir), "matrices", MatNames + ".mat");
+MatrixIds = [
+    "PARSEC/Si5H12";       % 19,896
+    "PARSEC/SiO";          % 33,401
+    "GHS_indef/mario001";  % 38,434
+    "Schenk_IBMNA/c-65";   % 48,066
+    "Andrews/Andrews";     % 60,000
+    "PARSEC/Ga3As3H12";    % 61,349
+    "Mulvey/finan512";     % 74,752
+    "PARSEC/Si34H36";      % 97,569
+    "PARSEC/Ga10As10H30";  % 113,081
+    "PARSEC/SiO2"          % 155,331
+];
+MatNames = extractAfter(MatrixIds, "/");
 
 if ispc || ismac
     fileNo_list = 1;

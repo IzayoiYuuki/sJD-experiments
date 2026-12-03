@@ -13,7 +13,7 @@ for nex_max_factor = nex_max_factor_list
         mat_name = MatNames(fileNo);
         fprintf("\nMatrix: %s\n", mat_name);
 
-        [A, ~] = readmatrix(FileNames(fileNo));
+        [A, ~] = readmatrix(MatrixIds(fileNo));
 
         N = size(A, 1);
         nev = nev_func(N);

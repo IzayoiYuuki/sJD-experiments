@@ -3,8 +3,9 @@ function setup_sJDpaper()
 
 project_dir = fileparts(mfilename("fullpath"));
 addpath(project_dir);
+addpath(fullfile(project_dir, "deps"));
+setup_ssget(project_dir);
 addpath(fullfile(project_dir, "experiments"));
-addpath(fullfile(project_dir, "matrices"));
 
 % Use the bundled implementations ahead of any older solver paths.
 toolbox_src = fullfile(project_dir, "lib", "RandomizedEigensolverToolbox", "src");

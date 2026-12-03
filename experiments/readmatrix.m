@@ -1,7 +1,7 @@
-function [A, B] = readmatrix(filename)
+function [A, B] = readmatrix(matrix_id)
 
-data = load(filename, "Problem");
-A = data.Problem.A;
+Problem = ssget(char(matrix_id));
+A = Problem.A;
 
 [n] = size(A, 1);
 
@@ -18,3 +18,5 @@ if shift > 0
 end
 
 B = speye(n);
+
+end
