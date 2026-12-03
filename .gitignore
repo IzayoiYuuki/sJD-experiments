@@ -1,0 +1,8 @@
+.DS_Store
+*.asv
+*.out
+*.err
+*.mat
+
+/lib/*
+!/lib/download_lib.m
