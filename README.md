@@ -32,5 +32,6 @@ The five corresponding batch scripts in `sbatch/` can complete **steps 1 and 2**
 | --- | --- |
 | `plot_reshistory` | Figure 1 and supplementary Figures S1–S10 |
 | `plot_ratios` | Figure 2 |
+| `generate_matrix_table` | Table 1 in the paper and supplementary material |
 | `print_correctness` | Table 2 in the paper and supplementary material |
 | `print_performance` | Table 3 in the paper and supplementary material |
