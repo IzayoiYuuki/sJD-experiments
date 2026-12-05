@@ -1,4 +1,4 @@
-exp_JD_settings;
+plot_settings;
 
 files = [dir(fullfile(data_path, "JD_results_*.mat")); ...
     dir(fullfile(data_path, "sJD_*_results_*.mat"))];

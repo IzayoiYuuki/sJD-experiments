@@ -1,4 +1,4 @@
-exp_JD_settings;
+plot_settings;
 take_mid;
 % Read the single-trial files created by take_mid.
 

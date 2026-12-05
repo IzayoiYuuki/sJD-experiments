@@ -1,4 +1,4 @@
-exp_JD_settings;
+plot_settings;
 
 n_matrices = numel(MatrixIds);
 Matrix = MatNames(1:n_matrices);

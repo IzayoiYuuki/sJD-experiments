@@ -6,6 +6,7 @@ addpath(project_dir);
 
 % Add experiments to MATLAB path.
 addpath(fullfile(project_dir, "experiments"));
+addpath(fullfile(project_dir, "postprocessing"));
 
 % Install dependecies, if necessary.
 addpath(fullfile(project_dir, "deps"));
