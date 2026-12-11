@@ -17,7 +17,7 @@ res_tol = 1e-8;
 for fileNo = 1 : n_matrices
     fprintf("Matrix %d/%d: %s\n", fileNo, n_matrices, MatrixIds(fileNo));
 
-    [A, ~] = readmatrix(MatrixIds(fileNo));
+    [A, ~] = loadmatrix(MatrixIds(fileNo));
     nnz_shifted(fileNo) = nnz(A);
     mat_size(fileNo) = size(A, 1);
 

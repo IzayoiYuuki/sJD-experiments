@@ -18,7 +18,7 @@ for s_factor = flip(s_factor_list)
             mat_name = MatNames(fileNo);
             fprintf("\nMatrix: %s\n", mat_name);
 
-            [A, ~] = readmatrix(MatrixIds(fileNo));
+            [A, ~] = loadmatrix(MatrixIds(fileNo));
 
             N = size(A, 1);
             nev = nev_func(N);
