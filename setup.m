@@ -11,7 +11,7 @@ addpath(fullfile(project_dir, "postprocessing"));
 % Install dependecies, if necessary.
 addpath(fullfile(project_dir, "deps"));
 setup_ssget(project_dir);
-setup_randomized_eigensolver_toolbox(project_dir);
+setup_rise(project_dir);
 
 % Create results directory, if necessary.
 result_dirs = fullfile(project_dir, "results", ["data", "figures"]);

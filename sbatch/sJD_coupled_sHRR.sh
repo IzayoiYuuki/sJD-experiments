@@ -56,7 +56,7 @@ echo "Job started at: $(date)"
 echo "=========================================="
 echo ""
 
-matlab -batch "cd(getenv('SJDPAPER_ROOT')); setup_sJDpaper; exp_sJD_coupled_sHRR;"
+matlab -batch "cd(getenv('SJDPAPER_ROOT')); setup; exp_sJD_coupled_sHRR;"
 matlab_status=$?
 
 echo ""

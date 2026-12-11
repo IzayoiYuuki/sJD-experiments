@@ -5,5 +5,5 @@
 *.mat
 
 /deps/ssget/
-/deps/rest/
+/deps/rise/
 /results/
