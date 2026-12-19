@@ -1,6 +1,6 @@
 # A Sketched Block Jacobi–Davidson Method for Large-Scale Symmetric Eigenvalue Problems
 
-This repository contains the code to replicate the experiments in the manuscrip:
+This repository contains the code to replicate the experiments in the manuscript listed below.
 
 > Massimiliano Fasi, Stefan Güttel, Jingyu Liu, and Yuqi Liu. (2026) *A Sketched Block Jacobi–Davidson Method for Large-Scale Symmetric Eigenvalue Problems*.
 
@@ -12,11 +12,11 @@ These experiments have two external dependencies:
 + the [RISE Toolbox](https://github.com/IzayoiYuuki/RISE), a collection of symmetric eigensolvers for MATLAB; and
 + [ssget](http://sparse.tamu.edu/files/ssget.tar.gz), a MATLAB interface to the SuiteSparse Matrix Collection.
 
-The script `setup.m` installs these dependencies in the `deps/` directory, if necessary, and adds them to the MATALB path. The script is invoked automatically if MATLAB starts from the root directory of the repository.
+From the repository root, run `setup_sJDpaper` in MATLAB at the start of each session. This function installs missing dependencies in `deps/`, adds the required directories to the MATLAB path, and creates the results directories.
 
 ### 2. Generating the experimental data
 
-The experiments can be replicated by running the six scripts in the `experiments/` directory.
+Run the six scripts below in MATLAB. The full experiment uses Linux, MATLAB R2026a, and Parallel Computing Toolbox. On Windows and macOS the scripts run one small test configuration. The postprocessing scripts expect the full Linux results.
 
 | Script | Description |
 |---|---|
@@ -31,7 +31,7 @@ The `sbatch/` directory contains six Slurm scripts that install the dependencies
 
 ### 3. Generating the figures and tables
 
-The figures and tables in the mansucript and corresponding supplementary material can be generated using the scripts in the `postprocessing` directory. The figures in the manuscript are generated using `pgfplots`, which reads the data from `.csv` as follows.
+The figures and tables in the manuscript and corresponding supplementary material can be generated using the scripts in the `postprocessing` directory. The figures in the manuscript are generated using `pgfplots`, which reads the data from `.csv` as follows.
 
 | Script | Generated `.csv` file | Corresponding figure or table |
 | --- | --- | --- |
